@@ -4,7 +4,7 @@
 
 # Shree Varshan Suresh Kumar
 
-CSE undergrad (ML/AI) · building ML systems, Security
+CSE undergrad (ML/AI) · AI, systems, Security
 
 </div>
 
@@ -24,20 +24,14 @@ CSE undergrad (ML/AI) · building ML systems, Security
 ### Research Interests
 
 ```
-├── Security in ML & DL
-├── Low-level Systems + ML intersection (efficient inference, model compression)
-└── Competitive Programming
+├── Security in LLMs
+├── Low-level Systems 
+├── AI agents, Harness
+└── Cloud
+
 ```
 
 <br>
-
-### Contribution Graph
-
-<div align="center">
-
-[![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mevarx&bg_color=0d1117&color=c084fc&line=c084fc&point=ffffff&area=true&area_color=c084fc&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
 
 <br>
 
