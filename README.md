@@ -14,7 +14,7 @@ CSE undergrad (ML/AI) · building ML systems, Security
 
 <div align="center">
 
-[![](https://skillicons.dev/icons?i=go,cpp,py,pytorch,js&theme=dark)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=go,cpp,py,rust,pytorch,ts,cloudflare,docker&theme=dark)](https://skillicons.dev)
 [![](https://skillicons.dev/icons?i=git,linux,&theme=dark)](https://skillicons.dev)
 
 </div>
